@@ -3,6 +3,19 @@ import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
+import { useGSAP } from '@gsap/react';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+import reactLogo from '../assets/logos/react.png';
+import svelteLogo from '../assets/logos/svelte.png';
+import tailwindLogo from '../assets/logos/tailwind.png';
+import htmlLogo from '../assets/logos/html.png';
+import cssLogo from '../assets/logos/css-3.png';
+import jsLogo from '../assets/logos/javascript.png';
+import photoshopLogo from '../assets/logos/photoshop.png';
+import illustratorLogo from '../assets/logos/illustrator.png';
+import figmaLogo from '../assets/logos/figma.png';
+
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const Skills = () => {
@@ -88,14 +101,14 @@ const Skills = () => {
                         <div className="flex flex-row gap-6 mx-auto py-3.5 justify-center items-center">
 
                             <img
-                                src="src/assets/logos/react.png"
+                                src={reactLogo}
                                 alt=""
                                 className="w-16 h-16 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(97, 218, 251, 0.5))' }}
                             />
 
                             <img
-                                src="src/assets/logos/svelte.png"
+                                src={svelteLogo}
                                 alt=""
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(255, 62, 0, 0.5))' }}
@@ -109,7 +122,7 @@ const Skills = () => {
                             /> */}
 
                             <img
-                                src="src/assets/logos/tailwind.png"
+                                src={tailwindLogo}
                                 alt="Tailwind CSS"
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(56, 189, 248, 0.5))' }}
@@ -129,14 +142,14 @@ const Skills = () => {
                         <div className="flex flex-row gap-6 mx-auto py-3.5 justify-center items-center">
 
                             <img
-                                src="src/assets/logos/html.png"
+                                src={htmlLogo}
                                 alt="HTML"
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(228, 77, 38, 0.5))' }}
                             />
 
                             <img
-                                src="src/assets/logos/css-3.png"
+                                src={cssLogo}
                                 alt="CSS"
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(38, 77, 228, 0.5))' }}
@@ -144,7 +157,7 @@ const Skills = () => {
 
 
                             <img
-                                src="src/assets/logos/javascript.png"
+                                src={jsLogo}
                                 alt="JavaScript"
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(247, 223, 30, 0.5))' }}
@@ -173,21 +186,21 @@ const Skills = () => {
                         <div className="flex flex-row gap-6 mx-auto py-3.5 justify-center items-center">
 
                             <img
-                                src="src/assets/logos/photoshop.png"
+                                src={photoshopLogo}
                                 alt="Photoshop"
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(49, 168, 255, 0.5))' }}
                             />
 
                             <img
-                                src="src/assets/logos/illustrator.png"
+                                src={illustratorLogo}
                                 alt="Illustrator"
                                 className="w-14 h-14 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(255, 154, 0, 0.5))' }}
                             />
 
                             <img
-                                src="src/assets/logos/figma.png"
+                                src={figmaLogo}
                                 alt="Figma"
                                 className="w-12 h-12 object-contain hover:scale-105 transition duration-300 ease-out"
                                 style={{ filter: 'drop-shadow(0 0 10px rgba(162, 89, 255, 0.5))' }}
