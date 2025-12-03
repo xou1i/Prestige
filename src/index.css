@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Sooner';
+  src: url('./assets/assets/fonts/sooner.otf') format('opentype');
+}
+
+body {
+  font-family: 'Poppins', sans-serif !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes menuOpen {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes menuClose {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+.animate-menuOpen {
+  animation: menuOpen 0.3s ease-out forwards;
+}
+
+.animate-menuClose {
+  animation: menuClose 0.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
