@@ -3,9 +3,6 @@ import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-import { useGSAP } from '@gsap/react';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
 import reactLogo from '../assets/logos/react.png';
 import svelteLogo from '../assets/logos/svelte.png';
 import tailwindLogo from '../assets/logos/tailwind.png';
